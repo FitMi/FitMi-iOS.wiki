@@ -60,6 +60,12 @@
 
 2. How to handle offline exercise data and its update
     * Store a status snapshot when app goes to background.
+    * When use comes back, take the snapshot, calculate base on the time ecllapsed
+        - Calculation of mood
+        - Process data between last and current checkins
+            + data is calculated in the interval of 1 day
+            + update HP based on the data for each day
+            + calculation for offline data doesn't consider the mood of component
 
 ### Statistic Page (Mi Only, Human refer to Health.app)
 1. Show latest data for today in a separate section
