@@ -1,17 +1,24 @@
 ### Mi Data
-1. Data model
+1. Data model - Attributes
     * HP: computed from other property
-    * Speed: computed from steps
-    * Endurance: computed from disatnce
-    * Agility: computed from flights climbed
-    * Mood (50 😶 - 100 😆): computed from interaction
+    * Speed: computed from human.steps (Goal is calculated from the average step counts of past 7 days. If data is not there (e.g. new iPhone), use the default value of 5000)
+    * Endurance: computed from distance (Goal is calculated from the average walking+running distance of past 7 days. If data is not there (e.g. new iPhone), use the default value of 2km)
+    * Agility: computed from flights climbed (Goal is calculated from the average flight climbed of past 7 days. If data is not there (e.g. new iPhone), use the default value of 5)
+    * Mood (50 😶 - 100 😆): computed from interaction (Each petting interaction contributes to 10 points, only 2 petting interaction is allowed every hour)
+    * XP (each login contributes to 100 exp, value need further discussion)
+    * Level (EXP table)
 
 2. How to store? and what to store
+    * 
 3. Computed properties' formula?
+
+### Mi Name
+1. Name generation
+2. User input names
 
 ### Basic Sprite(Mi) Actions
 1. Walking
-2. Self Petting
+2. Sang Xin Bing Kuang
 3. Staring Roof
 
 ### Status Snapshot
@@ -19,11 +26,24 @@
 2. Mi data
 
 ### Exercise
-1. What to display in exercise view?
-2. How to handle offline exercise data and its update?
+1. What to display in exercise view
+    * Human Calories
+    * Steps
+    * Distance
+    * Sports Mode
+    * Flights
+    * Mi reactions (you run I run)
+    * Changes in attribute bars
+
+2. How to handle offline exercise data and its update
     * Store a status snapshot when app goes to background.
 
 ### Statistic Page (Mi Only, Human refer to Health.app)
 1. Show latest data for today in a separate section
 2. Show the recent 7 days in charts (only organised by summary of the day for now)
 3. Older data are shown in tables (similar to Health.app)
+
+### Future work
+* Achievements
+* Battle
+* Mi Items
