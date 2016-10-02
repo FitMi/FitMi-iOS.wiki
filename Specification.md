@@ -72,6 +72,7 @@
 1. Show latest data for today in a separate section
 2. Show the recent 7 days in charts (only organised by summary of the day for now)
 3. Older data are shown in tables (similar to Health.app)
+4. Exercise records
 
 ### Future work
 * Achievements
