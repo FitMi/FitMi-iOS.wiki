@@ -47,6 +47,7 @@
 ### Status Snapshot
 1. Timestamp
 2. Mi data
+    - Mood
 
 ### Exercise
 1. What to display in exercise view
@@ -65,7 +66,7 @@
         - Process data between last and current checkins
             + data is calculated in the interval of 1 day
             + update HP based on the data for each day
-            + calculation for offline data doesn't consider the mood of component
+            + calculation for offline data doesn't consider the mood of component in version 1
 
 ### Statistic Page (Mi Only, Human refer to Health.app)
 1. Show latest data for today in a separate section
