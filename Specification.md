@@ -1,4 +1,5 @@
-Welcome to the FitMi-iOS wiki!
+#### Exercise Mode
+
 
 #### Sprite(Mi) Actions
 
