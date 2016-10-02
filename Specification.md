@@ -1,6 +1,7 @@
 #### Exercise Mode
 
 
+
 #### Sprite(Mi) Actions
 
 1. Walking
