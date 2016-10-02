@@ -1,14 +1,17 @@
 ### Mi Data
 1. Data model - Attributes
-    * **HP**: computed from other property
-    * **Speed**: computed from human.steps (Goal is calculated from the average step counts of past 7 days. If data is not there (e.g. new iPhone), use the default value of 5000)
+    * **HP**: computed from other property in the past one week. When health goes to zero, Mi go die. This attribute also represents the max health in battle.
+    * **CP**: computed from XP and Level. Higher CP means higher attack.
+    * **Speed**: computed from human.steps (Goal is calculated from the average step counts of past 7 days. If data is not there (e.g. new iPhone), use the default value of 5000.)
     * **Endurance**: computed from distance (Goal is calculated from the average walking+running distance of past 7 days. If data is not there (e.g. new iPhone), use the default value of 2km)
     * **Agility**: computed from flights climbed (Goal is calculated from the average flight climbed of past 7 days. If data is not there (e.g. new iPhone), use the default value of 5)
     * **Mood** (50 😶 - 100 😆): computed from interaction (Each petting interaction contributes to 10 points, only 2 petting interaction is allowed every hour)
     * **XP** (each login contributes to 100 exp, value need further discussion)
     * **Level** (EXP table)
 
-2. How to store? and what to store
+2. How to store and what to store?
+    * Realm for iOS local database
+    * Start and end time
     * 
 3. Computed properties' formula?
 
@@ -17,8 +20,8 @@
 2. User input names
 
 ### Basic Sprite(Mi) Actions
-1. Walking
-2. Sang Xin Bing Kuang
+1. Running
+2. Playing
 3. Staring Roof
 
 ### Status Snapshot
