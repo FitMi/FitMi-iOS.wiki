@@ -19,9 +19,11 @@
         - computed from flights climbed (Goal is calculated from the average flight climbed of past 7 days.
         - If data is not there (e.g. new iPhone), use the default value of 5)
         - Agility should decrease based on time
-    * **Mood** (50 😶 - 100 😆): 
+    * **Mood**: 
+        - Min 50 to Max 100
         - computed from interaction 
         - Each petting interaction contributes to 10 points, only 2 petting interaction is allowed every hour
+        - Mood will decrease automatically every hour
     * **XP** 
         - each login contributes to 100 exp, value need further discussion
     * **Level** 
@@ -30,7 +32,7 @@
 2. How to store and what to store?
     * Realm for iOS local database
     * Exercise start time, end time, current mood
-    * 
+
 3. Computed properties' formula?
 
 ### Mi Name
