@@ -6,7 +6,7 @@
         - This attribute also represents the max health in battle.
         - Need an upper limit which correlates to level
         - HP is initialised to 100 on first use
-        - HP = `MIN(HP_YEST * 0.99 + (1 - 0.99) * HP_YEST * HP_TODAY_FACTOR, LEVEL_LIMIT)`
+        - HP = `MIN(HP_YEST * 0.95 + (1 - 0.95) * HP_YEST * HP_TODAY_FACTOR, LEVEL_LIMIT)`
         - HP_TODAY_FACTOR = `f((today_steps / today_steps_goal) * (today_distance / today_distance_goal) * (today_flights / today_flights_goal)) `
     * **Strength**: 
         - computed from human.steps (Goal is calculated from the average step counts of past 7 days.
@@ -37,29 +37,29 @@
         - You receive 4.00 XP for each second you are active the exercise
         - You will receive a bonus 250 XP reward upon finishing 1 goal
     * **Level** 
-        - 1   ----  1500
-        - 2   ----  3000
-        - 3   ----  4500
-        - 4   ----  6000
-        - 5   ----  7500
-        - 6   ----  8500
-        - 7   ----  9500
-        - 8   ----  10500
-        - 9   ----  11500
-        - 10  ----  12500
-        - 11  ----  13500
-        - 12  ----  14500
-        - 13  ----  15500
-        - 14  ----  16500
-        - 15  ----  17500
-        - 16  ----  18500
-        - 17  ----  19000
-        - 18  ----  19500
-        - 19  ----  20000
-        - 20  ----  20500
-        - 21  ----  21000
-        - 22  ----  21500
-        - 23+ ----  22000
+        - 1   ----  1500   ----  HP: 200
+        - 2   ----  3000   ----  HP: 250
+        - 3   ----  4500   ----  HP: 300
+        - 4   ----  6000   ----  HP: 350
+        - 5   ----  7500   ----  HP: 400
+        - 6   ----  8500   ----  HP: 450
+        - 7   ----  9500   ----  HP: 500
+        - 8   ----  10500  ----  HP: 550
+        - 9   ----  11500  ----  HP: 600
+        - 10  ----  12500  ----  HP: 650
+        - 11  ----  13500  ----  HP: 700
+        - 12  ----  14500  ----  HP: 750
+        - 13  ----  15500  ----  HP: 800
+        - 14  ----  16500  ----  HP: 850
+        - 15  ----  17500  ----  HP: 900
+        - 16  ----  18500  ----  HP: 950
+        - 17  ----  19000  ----  HP: 1000
+        - 18  ----  19500  ----  HP: 1050
+        - 19  ----  20000  ----  HP: 1100
+        - 20  ----  20500  ----  HP: 1150
+        - 21  ----  21000  ----  HP: 1200
+        - 22  ----  21500  ----  HP: 1250
+        - 23+ ----  22000  ----  HP: 1300
 
 2. How to store and what to store?
     * Realm for iOS local database
