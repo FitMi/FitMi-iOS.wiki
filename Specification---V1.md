@@ -26,6 +26,10 @@
         - computed from interaction 
         - Each petting interaction contributes to 10 points, only 2 petting interaction is allowed every hour
         - Mood will decrease automatically every hour
+    * **Goals** (where X, Y, Z are user defined variables)
+        - Steps goal = 4000 + X
+        - Distance goal = 2000 + Y
+        - Flights goal = 5 + Z
     * **XP** 
         - You receive 4.00 XP for each second you are active the exercise
         - You will receive a bonus 250 XP reward upon finishing 1 goal
@@ -55,10 +59,6 @@
 22  ----  21500
 23+ ----  22000
 ```
-    * Goals (where X, Y, Z are user defined variables)
-        - Steps goal = 4000 + X
-        - Distance goal = 2000 + Y
-        - Flights goal = 5 + Z
 
 2. How to store and what to store?
     * Realm for iOS local database
