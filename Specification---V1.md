@@ -27,9 +27,9 @@
         - Each petting interaction contributes to 10 points, only 2 petting interaction is allowed every hour
         - Mood will decrease automatically every hour
     * **Goals** (where X, Y, Z are user defined variables)
-        - Steps goal = 4000 + X
-        - Distance goal = 2000 + Y
-        - Flights goal = 5 + Z
+        - Steps goal = Floor(overall steps average)
+        - Distance goal = Floor(overall distance average)
+        - Flights goal = Floor(overall flights average)
     * **XP** 
         - You receive 4.00 XP for each second you are active the exercise
         - You will receive a bonus 250 XP reward upon finishing 1 goal
