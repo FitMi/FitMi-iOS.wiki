@@ -7,11 +7,11 @@
     * **CP**: 
         - computed from XP and Level. 
         - Higher CP means higher attack.
-    * **Speed**: 
+    * **Strength**: 
         - computed from human.steps (Goal is calculated from the average step counts of past 7 days.
         - If data is not there (e.g. new iPhone), use the default value of 5000.)
         - Speed should decrease based on time
-    * **Endurance**: 
+    * **Stamina**: 
         - computed from distance (Goal is calculated from the average walking+running distance of past 7 days.
         - If data is not there (e.g. new iPhone), use the default value of 2km)
         - Endurance should decrease based on time
