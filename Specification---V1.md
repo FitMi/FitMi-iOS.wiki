@@ -4,9 +4,7 @@
         - computed from other property in the past one week. 
         - When health goes to zero, Mi go die.
         - This attribute also represents the max health in battle.
-    * **CP**: 
-        - computed from XP and Level. 
-        - Higher CP means higher attack.
+        - (Strength + Stamina + Agility) / 2 + Level
     * **Strength**: 
         - computed from human.steps (Goal is calculated from the average step counts of past 7 days.
         - If data is not there (e.g. new iPhone), use the default value of 5000.)
