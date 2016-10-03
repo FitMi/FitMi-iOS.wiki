@@ -29,9 +29,9 @@
     * **Goals** (where X, Y, Z are user defined variables)
         - First use of the app: average of last week or overall depends on HealthKit api
         - If data from HealthKit is not available, set a default one
-        - Steps goal = Floor(overall steps average) (Default: 4000 steps)
-        - Distance goal = Floor(overall distance average) (Default: 4000 steps)
-        - Flights goal = Floor(overall flights average) (Default: 4000 steps)
+        - Steps goal = `Floor(overall steps average) (Default: 4000 steps)`
+        - Distance goal = `Floor(overall distance average) (Default: 4000 steps)`
+        - Flights goal = `Floor(overall flights average) (Default: 4000 steps)`
     * **XP** 
         - You receive 4.00 XP for each second you are active the exercise
         - You will receive a bonus 250 XP reward upon finishing 1 goal
