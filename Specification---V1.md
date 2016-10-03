@@ -1,5 +1,5 @@
 ### Mi Data
-1. Data model - Attributes
+1. Data model - Attributes [Date Scale: A-B-C-D-E-F-Today]
     * **HP**: 
         - computed from other property in the past one week. 
         - When health goes to zero, Mi go die.
@@ -11,23 +11,50 @@
         - computed from human.steps (Goal is calculated from the average step counts of past 7 days.
         - If data is not there (e.g. new iPhone), use the default value of 5000.)
         - Speed should decrease based on time
+        - Strength = `(A + B + C + D) * 4 / 1000 steps + E * 6 / 1000 steps + F * 8 / 1000 steps + Today * 10 / 1000 steps`
     * **Stamina**: 
         - computed from distance (Goal is calculated from the average walking+running distance of past 7 days.
         - If data is not there (e.g. new iPhone), use the default value of 2km)
-        - Endurance should decrease based on time
+        - Stamina = `(A + B + C + D) * 4 / 1000 meters + E * 6 / 1000 meters + F * 8 / 1000 meters + Today * 10 / 1000 meters`
     * **Agility**:
         - computed from flights climbed (Goal is calculated from the average flight climbed of past 7 days.
         - If data is not there (e.g. new iPhone), use the default value of 5)
         - Agility should decrease based on time
+        - Agility = `(A + B + C + D) * 2 / 1 floor + E * 3 / 1 floor + F * 4 / 1 floor + Today * 5 / 1 floor`
     * **Mood**: 
         - Min 50 to Max 100
         - computed from interaction 
         - Each petting interaction contributes to 10 points, only 2 petting interaction is allowed every hour
         - Mood will decrease automatically every hour
     * **XP** 
-        - each login contributes to 100 exp, value need further discussion
+        - You receive 4.00 XP for each second you are active the exercise
+        - You will receive a bonus 250 XP reward upon finishing 1 goal
     * **Level** 
-        - EXP table
+```
+        1   1500
+        2   3000
+        3   4500
+        4   6000
+        5   7500
+        6   8500
+        7   9500
+        8   10500
+        9   11500
+        10  12500
+        11  13500
+        12  14500
+        13  15500
+        14  16500
+        15  17500
+        16  18500
+        17  19000
+        18  19500
+        19  20000
+        20  20500
+        21  21000
+        22  21500
+        23+ 22000
+```
 
 2. How to store and what to store?
     * Realm for iOS local database
