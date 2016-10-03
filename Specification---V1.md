@@ -4,6 +4,7 @@
         - computed from other property in the past one week. 
         - When health goes to zero, Mi go die.
         - This attribute also represents the max health in battle.
+        - Need a upper limit which correlates to level
         - (Strength + Stamina + Agility) / 2 + Level
     * **Strength**: 
         - computed from human.steps (Goal is calculated from the average step counts of past 7 days.
