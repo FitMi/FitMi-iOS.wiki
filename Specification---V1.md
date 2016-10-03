@@ -36,7 +36,7 @@
         - Distance goal = `Floor(overall distance average) (Default: 4000 steps)`
         - Flights goal = `Floor(overall flights average) (Default: 4000 steps)`
     * **XP** 
-        - You receive 4.00 XP for each steps you are active the exercise
+        - You receive 2 XP for each steps you are active the exercise
         - You will receive a bonus 250 XP reward upon finishing 1 goal
     * **Level** 
         - `1   ----  1500   ----  HP: 200`
