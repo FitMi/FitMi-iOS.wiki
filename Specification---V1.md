@@ -5,7 +5,8 @@
         - When health goes to zero, Mi go die.
         - This attribute also represents the max health in battle.
         - Need an upper limit which correlates to level
-        - (Strength + Stamina + Agility) / 2 + Level
+        - HP = MIN(HP_YEST + f(TODAY'S VALUE - GOAL), LEVEL_LIMIT)
+        - f = function(x) {}
     * **Strength**: 
         - computed from human.steps (Goal is calculated from the average step counts of past 7 days.
         - If data is not there (e.g. new iPhone), use the default value of 5000.)
