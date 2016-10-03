@@ -1,5 +1,7 @@
 ### Mi Data
 1. Data model - Attributes [Date Scale: A-B-C-D-E-F-Today]
+    * **Age**
+        - Number of days
     * **HP**: 
         - computed from other property in the past one week. 
         - When health goes to zero, Mi go die.
