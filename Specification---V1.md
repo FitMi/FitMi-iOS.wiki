@@ -30,7 +30,8 @@
         - You receive 4.00 XP for each second you are active the exercise
         - You will receive a bonus 250 XP reward upon finishing 1 goal
     * **Level** 
-```1   ----  1500
+```
+1   ----  1500
 2   ----  3000
 3   ----  4500
 4   ----  6000
