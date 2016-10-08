@@ -17,7 +17,7 @@
         - Strength = `(A + B + C + D) * 4 / 1000 steps + E * 6 / 1000 steps + F * 8 / 1000 steps + Today * 10 / 1000 steps`
     * **Stamina**: 
         - computed from distance (Goal is calculated from the average walking+running distance of past 7 days.
-        - If data is not there (e.g. new iPhone), use the default value of 2km)
+        - If data is not there (e.g. new iPhone), use the default value of 2500m)
         - Stamina = `(A + B + C + D) * 4 / 1000 meters + E * 6 / 1000 meters + F * 8 / 1000 meters + Today * 10 / 1000 meters`
     * **Agility**:
         - computed from flights climbed (Goal is calculated from the average flight climbed of past 7 days.
